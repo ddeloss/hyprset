@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=hyprset
+Comment=Edit your Hyprland configuration
+Exec=__HYPRSET_DIR__/run.sh
+Icon=preferences-desktop
+Terminal=false
+Categories=Settings;
